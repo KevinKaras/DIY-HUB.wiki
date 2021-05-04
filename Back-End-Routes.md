@@ -4,7 +4,7 @@
 
 A user can view all the posts from other users.
 
-GET /api/home 
+GET /api/users 
 
 
 ## Sign Up Page
