@@ -31,4 +31,4 @@ This grabs the form to create a post, as a logged in user.
 ## `/posts`
 
 
-Displays posts with photos and the text contained in the post.
+Displays a more specific single post with photos and the text contained in the post.
