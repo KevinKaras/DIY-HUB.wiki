@@ -1,29 +1,34 @@
 # Front-End Routes
 
-## Home Page 
-* GET /
+## `/`
 
 
-
-## Sign Up Page
-* GET /signup
+This grabs the home page, showing all of the posts from various users for the new user to click on and examine.
 
 
-## Login Page
-* GET /login
-* POST /login
+## `/signup`
 
 
-## Profile Page
-* GET /profiles
+This grabs the page to allow the user to fill in a form and submit upon completion. Redirecting back to home.
+
+## `/login`
 
 
-## Post Creation Page
-* GET /profile/create
-* POST /profile/create
+This grabs the page to allow the user to fill in a form and log into an existing account. Redirecting back to home.
 
-## Posts View Page
-* GET /posts/
-* POST /posts/
-* DELETE /posts/
+## `/profile`
 
+
+This grabs the page to allow the user to view their profile or the profile of other users.
+
+
+## `/posts/create`
+
+
+This grabs the form to create a post, as a logged in user.
+
+
+## `/posts`
+
+
+Displays posts with photos and the text contained in the post.
