@@ -1,0 +1,39 @@
+# Database Tables
+
+## Users
+| column name    | type    | details               |
+|----------------|---------|-----------------------|
+| id             | integer | not null, primary key |
+| name           | string  | not null              |
+| email          | string  | not null              |
+| hashedPassword | string  | not null              |
+
+## Posts 
+| column name  | type    | details               |
+|--------------|---------|-----------------------|
+| id           | integer | not null, primary key |
+| title        | string  | not null              |
+| userId       | integer | not null, foreign key |
+| instructions | string  | not null              |
+
+## Photos
+| column name | type    | details               |
+|-------------|---------|-----------------------|
+| id          | integer | not null, primary key |
+| userId      | integer | not null, foreign key |
+| postId      | integer | not null, foreign key |
+| imageURL    | string  | not null              |
+
+## Likes
+| column name | type    | details               |
+|-------------|---------|-----------------------|
+| id          | integer | not null, primary key |
+| userId      | integer | not null, foreign key |
+| postId      | integer | not null, foreign key |
+
+## Comments
+| column name | type    | details               |
+|-------------|---------|-----------------------|
+| id          | integer | not null, primary key |
+| userId      | integer | not null, foreign key |
+| postId      | integer | not null, foreign key |
