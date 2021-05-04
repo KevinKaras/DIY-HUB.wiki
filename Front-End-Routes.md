@@ -15,15 +15,15 @@
 
 
 ## Profile Page
-* GET /profiles/<:id>
+* GET /profiles
 
 
-## Product Creation Page
+## Post Creation Page
 * GET /profile/create
 * POST /profile/create
 
-## Product View Page
-* GET /products/<:id>
-* POST /products/<:id>
-* DELETE /products/<:id>
+## Posts View Page
+* GET /posts/
+* POST /posts/
+* DELETE /posts/
 
