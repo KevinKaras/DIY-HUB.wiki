@@ -1,4 +1,6 @@
 # DIYHUB
+## Heroku
+* Hosted with Heroku
 
 ## MVP LIST
 
@@ -7,6 +9,7 @@
 * Users can log into the demo user to test out the site.
 
 ### 2. Profile
+* Users can sign up, log in, and log out.
 * Users can log into their account and look up old projects.
 * Users can add a profile picture.
 * Users can add a personal description.
