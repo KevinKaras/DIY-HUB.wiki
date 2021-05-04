@@ -22,6 +22,8 @@
 
 `Posts` Has Many `Comments`
 
+`userId` references the `Users` table
+
 ## Photos
 | column name | type    | details               |
 |-------------|---------|-----------------------|
@@ -34,6 +36,10 @@
  
 `Photo's` Has Many `Posts`
 
+`userId` references `Users` table
+
+`postId` references `Posts` table
+
 ## Likes
 | column name | type    | details               |
 |-------------|---------|-----------------------|
@@ -44,6 +50,10 @@
 `Like's` Belong to `Users`
 
 `Like's` Belong to `Posts`
+
+`userId` references `Users` table
+
+`postId` references `Posts` table
 
 ## Comments
 | column name | type    | details               |
@@ -56,6 +66,7 @@
 
 `Comments` Belong to `Posts`
 
-## Associations
-* userId references Users table
-* postId references Posts table
+`userId` references `Users` table
+
+`postId` references `Posts` table
+
