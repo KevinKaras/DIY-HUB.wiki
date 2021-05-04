@@ -39,3 +39,8 @@
 | id          | integer | not null, primary key |
 | userId      | integer | not null, foreign key |
 | postId      | integer | not null, foreign key |
+
+
+## Associations
+* userId references Users table
+* postId references Posts table
