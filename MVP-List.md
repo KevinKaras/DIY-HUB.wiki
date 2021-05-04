@@ -4,6 +4,7 @@
 
 ### 1. Add/Delete DIY Projects.
 * Users when logged in, can create or delete their own projects, with/or without photos.
+* Users can log into the demo user to test out the site.
 
 ### 2. Profile
 * Users can log into their account and look up old projects.
