@@ -18,6 +18,9 @@
 | userId       | integer | not null, foreign key |
 | instructions | string  | not null              |
 
+`Post` Belong to `Users`
+`Posts` Have Many `Comments`
+
 ## Photos
 | column name | type    | details               |
 |-------------|---------|-----------------------|
@@ -25,6 +28,9 @@
 | userId      | integer | not null, foreign key |
 | postId      | integer | not null, foreign key |
 | imageURL    | string  | not null              |
+
+`Photo's` Belong to many `Users`
+`Photo's` Belong to many `Posts`
 
 ## Likes
 | column name | type    | details               |
