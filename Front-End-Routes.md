@@ -28,7 +28,7 @@ This grabs the page to allow the user to view their profile or the profile of ot
 This grabs the form to create a post, as a logged in user.
 
 
-## `/posts`
+## `/posts/id`
 
 
 Displays a more specific single post with photos and the text contained in the post.
