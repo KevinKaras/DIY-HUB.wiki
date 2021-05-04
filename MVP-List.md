@@ -11,7 +11,6 @@
 ### 2. Profile
 * Users can sign up, log in, and log out.
 * Users can log into their account and look up old projects.
-* Users can add a profile picture.
 * Users can add a personal description.
 
 ### 3. Likes
