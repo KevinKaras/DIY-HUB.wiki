@@ -26,6 +26,7 @@ POST /api/login
 A user can view their own profile, or the profile of other users. The user can delete their profile if need be.
 
 GET /api/profile
+
 DELETE /api/profile
 
 
