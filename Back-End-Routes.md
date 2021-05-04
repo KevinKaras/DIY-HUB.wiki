@@ -42,3 +42,4 @@ A user can create a post if they are logged in.
 A user can examine a post in depth and read through the entire instructions.
 
 **GET** `/api/posts/<:id>`
+**POST** `/api/posts/<:id>`
