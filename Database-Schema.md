@@ -1,5 +1,6 @@
 # Database Schema
 
+![](https://github.com/KevinKaras/CapstoneProject/blob/main/images/05c78344a77b3ee238a45fb8569d5c93.png)
 
 ## Users
 | column name    | type    | details               |
