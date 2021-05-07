@@ -4,7 +4,7 @@
 
 A user can view all the posts from other users.
 
-**GET** `/api/users` 
+**GET** `/api/posts` 
 
 
 ## Sign Up Page:
@@ -25,9 +25,9 @@ A user can submit a form to login to an existing account.
 
 A user can view their own profile, or the profile of other users. The user can delete their profile if need be.
 
-**GET** `/api/profile`
+**GET** `/api/users`
 
-**DELETE** `/api/profile`
+**DELETE** `/api/users`
 
 
 ## Post Creation Page:
